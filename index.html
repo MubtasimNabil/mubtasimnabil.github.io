@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md. Mubtasim Anjum Nabil | Industrial &amp; Production Engineering</title>
+<meta name="description" content="Portfolio of Md. Mubtasim Anjum Nabil, Industrial and Production Engineering student at AUST. Take a factory tour of my thesis, product design projects, industrial attachments and tools.">
+<meta property="og:title" content="Md. Mubtasim Anjum Nabil | Industrial &amp; Production Engineering">
+<meta property="og:description" content="Take a factory tour of my projects, thesis and industrial attachments.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://mubtasimnabil.github.io/assets/img/profile.jpg">
+<meta name="theme-color" content="#16233a">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<a class="skip" href="#reception">Skip to content</a>
+
+<!-- ============ FACTORY MAP (navigation) ============ -->
+<header class="map" id="map">
+  <a class="brand" href="#gate" aria-label="Back to the factory gate">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 28V14l8 5v-5l8 5v-5l8 5V5h3v23z"/></svg>
+    <span>M. A. Nabil</span>
+  </a>
+  <button class="map-toggle" id="mapToggle" aria-expanded="false" aria-controls="mapList">
+    <span id="mapNow">Gate</span> <span aria-hidden="true">▾</span>
+  </button>
+  <nav aria-label="Factory map">
+    <ol id="mapList">
+      <li><a href="#gate" data-stop="gate"><i>1</i>Gate</a></li>
+      <li><a href="#reception" data-stop="reception"><i>2</i>Reception</a></li>
+      <li><a href="#lab" data-stop="lab"><i>3</i>Research Lab</a></li>
+      <li><a href="#studio" data-stop="studio"><i>4</i>Design Studio</a></li>
+      <li><a href="#floor" data-stop="floor"><i>5</i>Production Floor</a></li>
+      <li><a href="#tools" data-stop="tools"><i>6</i>Tool Room</a></li>
+      <li><a href="#dispatch" data-stop="dispatch"><i>7</i>Dispatch</a></li>
+    </ol>
+  </nav>
+  <div class="map-progress" aria-hidden="true"><span id="progressBar"></span></div>
+</header>
+
+<main>
+
+<!-- ============ 1. GATE ============ -->
+<section class="gate" id="gate" data-station="gate" aria-label="Factory gate">
+  <div class="stage" id="stage">
+
+    <div class="hero" id="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Welcome to my factory</p>
+        <h1>Md. Mubtasim <span>Anjum Nabil</span></h1>
+        <p class="lead">Industrial &amp; Production Engineering student, AUST</p>
+        <p class="focus">Production <b>•</b> Operations <b>•</b> Supply Chain</p>
+        <div class="actions">
+          <a class="btn primary" href="#reception" id="startTour">Start the tour <span aria-hidden="true">→</span></a>
+          <a class="btn" href="assets/cv/Md_Mubtasim_Anjum_Nabil_CV.pdf" download>Download CV</a>
+        </div>
+      </div>
+      <figure class="badge">
+        <span class="lanyard" aria-hidden="true"></span>
+        <img src="assets/img/profile.jpg" width="800" height="1064" alt="Portrait of Md. Mubtasim Anjum Nabil in a dark suit">
+        <figcaption><strong>Nabil</strong><span>Your tour guide · IPE</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="scene" id="scene" aria-hidden="true">
+      <svg id="factory" viewBox="225 165 750 355" preserveAspectRatio="xMidYMax meet">
+        <defs>
+          <linearGradient id="inside" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#27344d"/><stop offset=".7" stop-color="#8b97ab"/><stop offset="1" stop-color="#c3cad6"/>
+          </linearGradient>
+          <clipPath id="doorClip"><rect x="520" y="300" width="160" height="170"/></clipPath>
+        </defs>
+
+        <!-- clouds -->
+        <g class="cloud c1" fill="#fff"><ellipse cx="180" cy="90" rx="62" ry="20"/><ellipse cx="215" cy="76" rx="38" ry="24"/></g>
+        <g class="cloud c2" fill="#fff" opacity=".8"><ellipse cx="930" cy="60" rx="52" ry="16"/><ellipse cx="900" cy="50" rx="30" ry="18"/></g>
+
+        <!-- far skyline -->
+        <path d="M-800 440v-70h90v30h70v-55h50v75h90v-40h80v30h80v-50h60v40h60v40h70v-70h70v-30h40v55h60v-45h30v-40h16v85h70v45zM960 440v-60h55v-45h18v45h50v-30h55v50h62v-35h90v-30h30v45h80v-60h70v70h90v-40h100v80z" fill="#c9d4e2"/>
+
+        <!-- chimneys + smoke -->
+        <g fill="#c25a2b"><rect x="822" y="176" width="26" height="100"/><rect x="866" y="196" width="22" height="80"/></g>
+        <g fill="#f4f1ea"><rect x="822" y="188" width="26" height="10"/><rect x="866" y="207" width="22" height="8"/></g>
+        <g class="smoke" fill="#fff"><circle cx="835" cy="164" r="10"/><circle cx="835" cy="164" r="12"/><circle cx="835" cy="164" r="9"/></g>
+
+        <!-- sawtooth roof -->
+        <path d="M240 268l150-66v66l150-66v66l150-66v66l150-66v66l120-55v55z" fill="#31415f"/>
+        <path d="M390 202v66M540 202v66M690 202v66M840 202v66" stroke="#9fc4e8" stroke-width="10"/>
+
+        <!-- building -->
+        <rect x="240" y="266" width="720" height="204" fill="#e9e4da"/>
+        <rect x="240" y="266" width="720" height="14" fill="#31415f"/>
+        <g fill="#9fc4e8" stroke="#31415f" stroke-width="4">
+          <rect x="270" y="316" width="62" height="54"/><rect x="348" y="316" width="62" height="54"/><rect x="426" y="316" width="62" height="54"/>
+          <rect x="712" y="316" width="62" height="54"/><rect x="790" y="316" width="62" height="54"/><rect x="868" y="316" width="62" height="54"/>
+        </g>
+        <g stroke="#31415f" stroke-width="3"><path d="M301 316v54M379 316v54M457 316v54M743 316v54M821 316v54M899 316v54"/></g>
+        <rect x="240" y="440" width="720" height="30" fill="#b9b2a5"/>
+
+        <!-- sign -->
+        <rect x="488" y="258" width="224" height="34" rx="3" fill="#16233a"/>
+        <text x="600" y="281" text-anchor="middle" class="sign-text">PLANT 01 · PORTFOLIO</text>
+
+        <!-- door: interior then rolling shutter -->
+        <rect x="508" y="292" width="184" height="178" fill="#16233a"/>
+        <rect id="doorway" x="520" y="300" width="160" height="170" fill="url(#inside)"/>
+        <g stroke="#fff" stroke-opacity=".45" fill="none">
+          <path d="M520 470l62-70h36l62 70M558 300l26 60M642 300l-26 60M584 360h32v40h-32z"/>
+        </g>
+        <circle cx="600" cy="322" r="6" fill="#ffc533"/>
+        <g clip-path="url(#doorClip)">
+          <g id="shutter">
+            <rect x="520" y="300" width="160" height="170" fill="#8592a6"/>
+            <path stroke="#66748a" stroke-width="3" d="M520 316h160M520 332h160M520 348h160M520 364h160M520 380h160M520 396h160M520 412h160M520 428h160M520 444h160"/>
+            <rect x="520" y="456" width="160" height="14" fill="#ffc533"/>
+            <path d="M528 470l14-14h16l-14 14zM568 470l14-14h16l-14 14zM608 470l14-14h16l-14 14zM648 470l14-14h16l-14 14z" fill="#16233a"/>
+          </g>
+        </g>
+
+        <!-- ground + road -->
+        <rect x="-2000" y="470" width="5200" height="50" fill="#9aa4b5"/>
+        <path d="M520 470h160l70 50H450z" fill="#66748a"/>
+        <path d="M600 476v10M600 494v14" stroke="#fff" stroke-width="4"/>
+
+        <!-- fence + gate posts -->
+        <g stroke="#31415f" stroke-width="3" fill="none">
+          <path d="M-930 448H228M-930 462H228M972 448H2130M972 462H2130"/>
+          <path d="M-918 436v34M-888 436v34M-858 436v34M-828 436v34M-798 436v34M-768 436v34M-738 436v34M-708 436v34M-678 436v34M-648 436v34M-618 436v34M-588 436v34M-558 436v34M-528 436v34M-498 436v34M-468 436v34M-438 436v34M-408 436v34M-378 436v34M-348 436v34M-318 436v34M-288 436v34M-258 436v34M-228 436v34M-198 436v34M-168 436v34M-138 436v34M-108 436v34M-78 436v34M-48 436v34M-18 436v34M12 436v34M42 436v34M72 436v34M102 436v34M132 436v34M162 436v34M192 436v34M222 436v34M978 436v34M1008 436v34M1038 436v34M1068 436v34M1098 436v34M1128 436v34M1158 436v34M1188 436v34M1218 436v34M1248 436v34M1278 436v34M1308 436v34M1338 436v34M1368 436v34M1398 436v34M1428 436v34M1458 436v34M1488 436v34M1518 436v34M1548 436v34M1578 436v34M1608 436v34M1638 436v34M1668 436v34M1698 436v34M1728 436v34M1758 436v34M1788 436v34M1818 436v34M1848 436v34M1878 436v34M1908 436v34M1938 436v34M1968 436v34M1998 436v34M2028 436v34M2058 436v34M2088 436v34M2118 436v34"/>
+        </g>
+
+        <!-- trees -->
+        <g fill="#4c8a5a"><circle cx="186" cy="420" r="30"/><circle cx="212" cy="434" r="22"/><circle cx="1012" cy="416" r="32"/></g>
+        <path d="M184 440h6v30h-6zM1009 440h6v30h-6z" fill="#6b4a33"/>
+
+        <!-- truck -->
+        <g class="truck">
+          <rect x="1042" y="420" width="90" height="42" fill="#c7500f"/>
+          <path d="M1132 432h26l16 18v12h-42z" fill="#16233a"/>
+          <circle cx="1064" cy="466" r="11" fill="#16233a"/><circle cx="1150" cy="466" r="11" fill="#16233a"/>
+          <circle cx="1064" cy="466" r="4" fill="#cfd5df"/><circle cx="1150" cy="466" r="4" fill="#cfd5df"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="scroll-hint" id="hint" aria-hidden="true">Scroll to walk in <span>↓</span></div>
+    <div class="fade" id="fade"></div>
+  </div>
+</section>
+
+<!-- ============ 2. RECEPTION ============ -->
+<section class="room" id="reception" data-station="reception">
+  <div class="wrap">
+    <header class="station reveal">
+      <p>Station 02</p>
+      <h2>Reception</h2>
+      <span>Sign in, have a seat, and meet your guide.</span>
+    </header>
+
+    <div class="grid two">
+      <article class="card about reveal">
+        <h3>About me</h3>
+        <p class="big">I'm a final-year Industrial and Production Engineering student at AUST. I don't just want to know how things work on paper. I want to see how they actually happen.</p>
+        <p>That has taken me from steel and polymer factory floors to designing, building and flying a crop-watering drone. Finding out what I don't know is what keeps me pushing my limits.</p>
+      </article>
+
+      <article class="card reveal">
+        <h3>Education</h3>
+        <ol class="timeline">
+          <li>
+            <strong>B.Sc. in Industrial and Production Engineering</strong>
+            <span>Ahsanullah University of Science and Technology</span>
+            <em>2022 – 2027 (expected) · CGPA 3.57 / 4.00</em>
+          </li>
+          <li>
+            <strong>Higher Secondary Certificate (HSC)</strong>
+            <span>Engineering University School and College</span>
+            <em>GPA 5.00 / 5.00</em>
+          </li>
+          <li>
+            <strong>Secondary School Certificate (SSC)</strong>
+            <span>Dhaka Collegiate School</span>
+            <em>GPA 5.00 / 5.00</em>
+          </li>
+        </ol>
+      </article>
+    </div>
+
+    <div class="grid three">
+      <article class="card award reveal">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 6h20v12a10 10 0 01-20 0zM14 10H7v3a8 8 0 008 8M34 10h7v3a8 8 0 01-8 8M24 28v8M16 42h16M19 36h10v6H19z"/></svg>
+        <h4>40% scholarship</h4>
+        <p>Awarded following performance in the ISCEA Ptak Prize Global Case Competition.</p>
+      </article>
+      <article class="card award reveal">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><path d="M24 15l8.5 6.2-3.2 10H18.7l-3.2-10zM24 15V6M32.5 21.2l8.7-3M29.3 31.2l5.3 7.5M18.7 31.2l-5.3 7.5M15.500 21.200l-8.700-3"/></svg>
+        <h4>3× football champion</h4>
+        <p>University Inter-Batch Football Tournament, AUST.</p>
+      </article>
+      <article class="card award reveal">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40l4-12L32 8a5.7 5.7 0 018 8L20 36zM28 12l8 8M12 28l8 8"/></svg>
+        <h4>Off the clock</h4>
+        <p>Football, sketching (abstract art and poster colour painting) and reading.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="conveyor" data-next="Research Lab" aria-hidden="true"></div>
+
+<!-- ============ 3. RESEARCH LAB ============ -->
+<section class="room alt" id="lab" data-station="lab">
+  <div class="wrap">
+    <header class="station reveal">
+      <p>Station 03</p>
+      <h2>Research Lab</h2>
+      <span>My undergraduate thesis, on the bench right now.</span>
+    </header>
+
+    <article class="project-head reveal">
+      <p class="pill live">Ongoing · methodology stage · no lab results yet</p>
+      <h3>Jute-Reinforced Nylon Filament for 3D Printing</h3>
+      <p class="sub">Milled Jute Fiber-Reinforced Polyamide 6 Composite Filament for Fused Filament Fabrication</p>
+      <p class="question">Can Bangladesh's own jute make a better 3D printing material?</p>
+    </article>
+
+    <div class="grid three">
+      <article class="card reveal"><h4>Why</h4><p>Nylon (PA6) is strong, but printed parts warp as they cool, and it comes entirely from petrochemicals. Jute is stiff, renewable and grown locally.</p></article>
+      <article class="card reveal"><h4>What I'm working on</h4><p>Developing and designing the fabrication methodology for 1.75&nbsp;mm PA6 filaments reinforced with untreated and NaOH-treated milled tossa jute.</p></article>
+      <article class="card reveal"><h4>Expected outcome</h4><p>Models predict about <strong>9.5–13% higher stiffness</strong> at 5&nbsp;wt% jute, with less warping. Strength may stay level or drop. Lab testing will check this.</p></article>
+    </div>
+
+    <article class="card thermo reveal">
+      <h4>The challenge: a narrow temperature window</h4>
+      <p>Nylon has to melt without cooking the jute. Drag the temperature to see what happens.</p>
+      <div class="thermo-chart" id="thermoChart">
+        <div class="row"><span>Hemicellulose &amp; pectin start to break down</span><div class="track"><i class="bar soft" data-from="180" data-to="225"></i></div></div>
+        <div class="row"><span>PA6 melts</span><div class="track"><i class="bar nylon" data-from="217" data-to="223"></i></div></div>
+        <div class="row"><span>Planned extrusion</span><div class="track"><i class="bar target" data-from="235" data-to="240"></i></div></div>
+        <div class="row"><span>Jute loses strength fast when held</span><div class="track"><i class="bar warn" data-from="240" data-to="262"></i></div></div>
+        <div class="row"><span>Jute decomposes (TGA)</span><div class="track"><i class="bar danger" data-from="262" data-to="365"></i></div></div>
+        <div class="needle" id="needle" aria-hidden="true"></div>
+      </div>
+      <div class="axis" aria-hidden="true"><span></span><div><b>170 °C</b><b>270 °C</b><b>370 °C</b></div></div>
+      <label class="range"><span>Temperature: <output id="tempOut">237 °C</output></span>
+        <input type="range" id="temp" min="170" max="370" value="237">
+      </label>
+      <p class="readout" id="tempText" aria-live="polite">The planned extrusion window: nylon flows, and jute damage is kept low.</p>
+    </article>
+
+    <h4 class="section-label reveal">The plan</h4>
+    <ol class="flow reveal">
+      <li><b>Prepare</b><span>Wash and dry jute, treat half in 5 wt% NaOH, neutralise, mill to 0.12–0.20 mm</span></li>
+      <li><b>Mix</b><span>Grind PA6 to powder, dry both thoroughly and dry-blend</span></li>
+      <li><b>Extrude</b><span>Filabot EX6 single-screw, die at 235–240 °C, air-cooled 1.75 mm filament</span></li>
+      <li><b>Test</b><span>ATR-FTIR, SEM, TGA, DSC, melt flow index and tensile testing</span></li>
+      <li><b>Print</b><span>0.6 mm hardened nozzle; compare warping, clogging and accuracy with pure PA6</span></li>
+    </ol>
+
+    <h4 class="section-label reveal">Seven filament batches</h4>
+    <ul class="spools reveal">
+      <li style="--c:#e7e4dc"><i></i><b>PA6-0</b><span>pure nylon</span></li>
+      <li style="--c:#d9c79c"><i></i><b>UJ-1</b><span>1% untreated</span></li>
+      <li style="--c:#c4a968"><i></i><b>UJ-3</b><span>3% untreated</span></li>
+      <li style="--c:#a98a45"><i></i><b>UJ-5</b><span>5% untreated</span></li>
+      <li style="--c:#cfae8a"><i></i><b>TJ-1</b><span>1% treated</span></li>
+      <li style="--c:#b7895c"><i></i><b>TJ-3</b><span>3% treated</span></li>
+      <li style="--c:#96663c"><i></i><b>TJ-5</b><span>5% treated</span></li>
+    </ul>
+  </div>
+</section>
+
+<div class="conveyor" data-next="Design Studio" aria-hidden="true"></div>
+
+<!-- ============ 4. DESIGN STUDIO ============ -->
+<section class="room" id="studio" data-station="studio">
+  <div class="wrap">
+    <header class="station reveal">
+      <p>Station 04</p>
+      <h2>Design Studio</h2>
+      <span>Products and workspaces I designed to solve real problems.</span>
+    </header>
+    <nav class="jump reveal" aria-label="Projects in the design studio">
+      <a href="#drone">Smart Agro Drone</a>
+      <a href="#bench">Watchmaker Workstation</a>
+      <a href="#gluegun">Ergonomic Glue Gun</a>
+    </nav>
+
+    <!-- ---- DRONE ---- -->
+    <article class="project" id="drone">
+      <div class="project-head reveal">
+        <p class="pill done">Designed · Built · Flown · Sprayed</p>
+        <h3>Smart Agro Drone</h3>
+        <p class="sub">A low-cost crop-watering drone for small and medium farmers in Bangladesh</p>
+      </div>
+
+      <div class="grid two media-first drone-top">
+        <figure class="frame reveal">
+          <video width="784" height="490" class="auto" muted loop playsinline preload="none" poster="assets/video/drone-exploded.jpg" aria-label="Exploded view animation of the drone assembly"><source src="assets/video/drone-exploded.mp4" type="video/mp4"></video>
+          <figcaption>Exploded view of my SOLIDWORKS assembly</figcaption>
+        </figure>
+        <div class="card role reveal">
+          <h4>My role: Project lead <small>(team of 3)</small></h4>
+          <p>I led the project from farmer survey and QFD through SOLIDWORKS design, FEA, cost modelling and prototyping.</p>
+          <p class="tags"><span>SOLIDWORKS</span><span>FEA</span><span>QFD</span><span>DFM/DFA</span><span>Minitab</span><span>Excel</span><span>3D printing</span></p>
+        </div>
+      </div>
+
+      <h4 class="section-label reveal">Why: what 60 survey responses told us</h4>
+      <div class="stats reveal">
+        <div><b data-count="71.7">71.7</b><i>%</i><span>still water crops by hand, with buckets or hoses</span></div>
+        <div><b data-count="50">50</b><i>%</i><span>find watering physically tiring</span></div>
+        <div><b data-count="66.7">66.7</b><i>%</i><span>would switch to a drone-based method</span></div>
+        <div><b data-count="83.3">83.3</b><i>%</i><span>call ease of use a key feature</span></div>
+      </div>
+
+      <h4 class="section-label reveal">What we did</h4>
+      <ol class="steps">
+        <li class="reveal"><b>Listened</b><p>Surveyed people in several districts, at Sher-e-Bangla Agricultural University and online, then turned their needs into specifications with a House of Quality (QFD).</p></li>
+        <li class="reveal"><b>Designed for simplicity</b><p>Frame and landing skids as one part, four identical motors and a single modular battery pack, to cut parts and make field repairs easy.</p></li>
+        <li class="reveal"><b>Chose materials</b><p>Weighted decision matrices selected glass fibre reinforced plastic over carbon fibre, aluminium and ABS, and mechanical fastening over adhesive.</p></li>
+        <li class="reveal"><b>Stress-tested</b><p>Static FEA in SOLIDWORKS showed minimum factors of safety of 35–36 (frame), 33 (landing skids) and 7.4 (propeller).</p></li>
+        <li class="reveal"><b>Optimised &amp; costed</b><p>Taguchi DOE on the bolted joints, a bill of materials, a 7-year lifecycle cost model and a break-even analysis.</p></li>
+        <li class="reveal"><b>Built it</b><p>Made a 3D-printed model and a working prototype that flew and sprayed water.</p></li>
+      </ol>
+
+      <h4 class="section-label reveal">From screen to field <small>(tap a picture to enlarge)</small></h4>
+      <div class="gallery four reveal">
+        <figure><button class="zoom" data-full="assets/img/drone-cad.jpg"><img width="910" height="550" loading="lazy" src="assets/img/drone-cad.jpg" alt="SOLIDWORKS render of the quadcopter design with water tank and pump"></button><figcaption>1. CAD design</figcaption></figure>
+        <figure><button class="zoom" data-full="assets/img/drone-print.jpg"><img width="1200" height="899" loading="lazy" src="assets/img/drone-print.jpg" alt="White 3D-printed scale model of the drone"></button><figcaption>2. 3D-printed model</figcaption></figure>
+        <figure><button class="zoom" data-full="assets/img/drone-prototype.jpg"><img width="1200" height="900" loading="lazy" src="assets/img/drone-prototype.jpg" alt="Working drone prototype with water container and tube"></button><figcaption>3. Working prototype</figcaption></figure>
+        <figure><button class="zoom" data-full="assets/img/drone-field.jpg"><img width="628" height="391" loading="lazy" src="assets/img/drone-field.jpg" alt="The drone spraying water over a field at sunset"></button><figcaption>4. Spraying in the field</figcaption></figure>
+      </div>
+
+      <div class="grid two">
+        <div class="card viewer-card reveal">
+          <h4>Spin the model</h4>
+          <p>The model I prepared for 3D printing. Drag to rotate.</p>
+          <div class="viewer" id="viewer" data-src="assets/model/drone.bin">
+            <p class="viewer-msg" id="viewerMsg">Loading 3D model…</p>
+            <button class="btn primary viewer-touch" id="viewerTouch" hidden>Tap to rotate</button>
+          </div>
+          <div class="viewer-tools">
+            <button class="chip" id="zoomIn" aria-label="Zoom in">＋</button>
+            <button class="chip" id="zoomOut" aria-label="Zoom out">－</button>
+            <button class="chip" id="spin" aria-pressed="true">Auto-spin</button>
+          </div>
+        </div>
+        <div class="card reveal">
+          <h4>Stress analysis</h4>
+          <p>Factor of safety plots from SOLIDWORKS, with 100&nbsp;N applied to the main frame and 25&nbsp;N to each propeller.</p>
+          <div class="tabs" role="group" aria-label="Choose a part">
+            <button class="chip" aria-pressed="true" data-fea="frame" data-text="Frame: minimum factor of safety 35–36">Frame</button>
+            <button class="chip" aria-pressed="false" data-fea="skids" data-text="Landing skids: minimum factor of safety 33">Skids</button>
+            <button class="chip" aria-pressed="false" data-fea="prop" data-text="Propeller: minimum factor of safety 7.4">Propeller</button>
+          </div>
+          <button class="zoom fea" id="feaZoom" data-full="assets/img/fea-frame.jpg"><img width="1243" height="746" loading="lazy" id="feaImg" src="assets/img/fea-frame.jpg" alt="SOLIDWORKS factor of safety plot of the frame"></button>
+          <p class="readout" id="feaText">Frame: minimum factor of safety 35–36</p>
+        </div>
+      </div>
+
+      <article class="card breakeven reveal">
+        <h4>Try the business case</h4>
+        <p>Move the selling price and see when the product pays for itself. Fixed cost over 7 years is 12,91,500&nbsp;BDT; each unit costs 22,315&nbsp;BDT to make.</p>
+        <label class="range"><span>Selling price: <output id="priceOut">30,000 BDT</output></span>
+          <input type="range" id="price" min="25000" max="45000" step="500" value="30000">
+        </label>
+        <div class="stats small" aria-live="polite">
+          <div><b id="bepUnits">169</b><span>units to break even</span></div>
+          <div><b id="bepRev">50.7</b><span>lakh BDT revenue at that point</span></div>
+          <div><b id="bepYear">Year 5</b><span>on our 7-year sales forecast</span></div>
+        </div>
+        <ul class="legend"><li><i style="--c:#2a78d6"></i>Revenue</li><li><i style="--c:#eb6834"></i>Total cost</li></ul>
+        <div class="chart" id="chart"></div>
+        <details>
+          <summary>Show as a table</summary>
+          <div class="table-scroll"><table id="bepTable"><thead><tr><th>Units sold</th><th>Total cost (BDT)</th><th>Revenue (BDT)</th></tr></thead><tbody></tbody></table></div>
+        </details>
+      </article>
+    </article>
+
+    <!-- ---- BENCH ---- -->
+    <article class="project" id="bench">
+      <div class="project-head reveal">
+        <p class="pill">Ergonomics · SOLIDWORKS</p>
+        <h3>Ergonomic Watchmaker Workstation</h3>
+        <p class="sub">Watchmaking takes hours of delicate, two-handed work. The bench should fit the person, not the other way round.</p>
+      </div>
+
+      <div class="grid two">
+        <div class="card reveal"><h4>Why</h4><p>A traditional bench has a fixed table, fixed armrests, a stool without a backrest and no footrest. That can mean bent wrists, raised shoulders, early fatigue and a higher risk of musculoskeletal disorders.</p></div>
+        <div class="card role reveal"><h4>My role</h4><p>I designed the ergonomic workstation and modelled its key parts in SOLIDWORKS: the height-adjustable table, movable armrests, angled footrest and pegboard. I then built the full assembly, using body measurements we took from male classmates.</p><p class="fine">Some supporting models from GrabCAD.</p></div>
+      </div>
+
+      <h4 class="section-label reveal">Explore the workstation <small>(tap the numbers)</small></h4>
+      <div class="explorer reveal">
+        <div class="hotspots">
+          <img loading="lazy" src="assets/img/bench-main.jpg" width="1500" height="822" alt="Render of the redesigned watchmaker workstation with chair, lamp, magnifier and pegboard">
+          <button style="--x:44%;--y:43%" data-spot="0" aria-pressed="true" aria-label="Height-adjustable table">1</button>
+          <button style="--x:61%;--y:40%" data-spot="1" aria-pressed="false" aria-label="Movable armrests">2</button>
+          <button style="--x:49%;--y:90%" data-spot="2" aria-pressed="false" aria-label="Angled footrest">3</button>
+          <button style="--x:29%;--y:16%" data-spot="3" aria-pressed="false" aria-label="Pegboard and tool holders">4</button>
+          <button style="--x:56%;--y:10%" data-spot="4" aria-pressed="false" aria-label="Adjustable lamp and magnifier">5</button>
+          <button style="--x:80%;--y:57%" data-spot="5" aria-pressed="false" aria-label="Adjustable chair">6</button>
+        </div>
+        <aside class="spot-card" aria-live="polite">
+          <h5 id="spotTitle">Height-adjustable table</h5>
+          <img width="643" height="452" id="spotImg" src="assets/img/bench-table.jpg" alt="The work table with drawers">
+          <p id="spotText">Lets each user set the work surface about 50 mm below elbow height, so the shoulders stay relaxed.</p>
+        </aside>
+      </div>
+
+      <div class="grid two">
+        <div class="card reveal">
+          <h4>Fit it to the person</h4>
+          <p>Drag your sitting elbow height (measured up from the seat) and watch the table follow.</p>
+          <div class="lift">
+            <img width="502" height="377" src="assets/img/bench-low.jpg" alt="Table lowered" loading="lazy">
+            <img width="502" height="377" src="assets/img/bench-high.jpg" alt="Table raised" loading="lazy" id="liftHigh">
+          </div>
+          <label class="range"><span>Sitting elbow height: <output id="elbowOut">25.5 cm</output></span>
+            <input type="range" id="elbow" min="20.5" max="30.5" step="0.5" value="25.5">
+          </label>
+          <div class="ends"><span>20.5 cm · 5th percentile</span><span>95th percentile · 30.5 cm</span></div>
+          <p class="readout" aria-live="polite">Work surface: about <strong id="surfaceOut">20.5 cm</strong> above the seat (50 mm below the elbow).</p>
+        </div>
+        <div class="card reveal">
+          <h4>Outcome</h4>
+          <p>A complete 3D workstation concept, designed around 5th to 95th percentile sitting elbow heights (20.5–30.5&nbsp;cm), with each main change linked to an established ergonomic guideline.</p>
+          <ul class="ticks">
+            <li>Neutral posture and straight wrists</li>
+            <li>Light, magnifier and tools within the normal work area</li>
+            <li>"Let the small person reach, let the large person fit"</li>
+          </ul>
+          <button class="zoom" data-full="assets/img/bench-room.jpg"><img width="1230" height="820" loading="lazy" src="assets/img/bench-room.jpg" alt="Room view showing the workstation in a workshop"></button>
+        </div>
+      </div>
+    </article>
+
+    <!-- ---- GLUE GUN ---- -->
+    <article class="project" id="gluegun">
+      <div class="project-head reveal">
+        <p class="pill">Hand tool redesign · SOLIDWORKS</p>
+        <h3>Ergonomic Glue Gun</h3>
+        <p class="sub">Two small changes for a tool people squeeze again and again.</p>
+      </div>
+      <div class="grid two media-first">
+        <figure class="frame reveal">
+          <div class="compare" id="compare">
+            <img src="assets/img/glue-after.jpg" width="750" height="600" alt="Redesigned glue gun with a long contoured trigger and built-in stand" loading="lazy">
+            <img src="assets/img/glue-before.jpg" width="750" height="600" alt="Traditional glue gun with a short trigger and no stand" class="top" loading="lazy">
+            <span class="tag l">Before</span><span class="tag r">After</span>
+            <span class="handle" aria-hidden="true"></span>
+            <input type="range" min="0" max="100" value="50" id="compareRange" aria-label="Drag to compare the old and new glue gun">
+          </div>
+          <figcaption>Drag to compare: traditional design and my redesign</figcaption>
+        </figure>
+        <div class="stack">
+          <div class="card reveal"><h4>Why</h4><p>A traditional glue gun has a short trigger that concentrates force on a small area of the finger. It also can't stand up, so it gets laid flat, where hot glue can drip.</p></div>
+          <div class="card reveal"><h4>What I changed</h4>
+            <ul class="ticks">
+              <li><strong>Longer, contoured trigger</strong> that spreads the squeeze over more of the hand. Pressure = Force ÷ Area, so a larger area means less pressure.</li>
+              <li><strong>Built-in stand</strong> that keeps the gun upright during pauses.</li>
+            </ul>
+          </div>
+          <div class="card reveal"><h4>Outcome</h4><p>A redesigned concept intended to reduce finger strain, glue drips and damage to the work surface.</p></div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<div class="conveyor" data-next="Production Floor" aria-hidden="true"></div>
+
+<!-- ============ 5. PRODUCTION FLOOR ============ -->
+<section class="room alt" id="floor" data-station="floor">
+  <div class="wrap">
+    <header class="station reveal">
+      <p>Station 05</p>
+      <h2>Production Floor</h2>
+      <span>Industrial attachments on live, 24/7 factory floors.</span>
+    </header>
+
+    <p class="intro reveal">Stepping out of the classroom changed how I look at engineering. I saw how raw materials and scrap actually become finished goods, along with the bottlenecks, quality checks and teamwork that keep continuous production moving.</p>
+
+    <article class="project" id="ispat">
+      <div class="project-head reveal">
+        <p class="pill">Industrial Trainee · 7 days · Kunia, Targach, Gazipur</p>
+        <h3>Anwar Ispat Ltd.</h3>
+        <p class="sub">Secondary steelmaking: from scrap to TMT rebar</p>
+      </div>
+
+      <div class="grid photos">
+        <figure class="reveal"><button class="zoom" data-full="assets/img/ispat-gate.jpg"><img width="900" height="1200" loading="lazy" src="assets/img/ispat-gate.jpg" alt="Nabil standing in front of the Anwar Ispat factory building"></button></figure>
+        <figure class="reveal"><button class="zoom" data-full="assets/img/ispat-floor.jpg"><img width="900" height="1200" loading="lazy" src="assets/img/ispat-floor.jpg" alt="Nabil in a hard hat on the rolling mill floor"></button></figure>
+        <figure class="reveal"><video width="480" height="864" class="auto" muted loop playsinline preload="none" poster="assets/video/rebar.jpg" aria-label="Video of hot steel moving through the plant"><source src="assets/video/rebar.mp4" type="video/mp4"></video><figcaption>Hot steel on the move</figcaption></figure>
+      </div>
+
+      <article class="card journey reveal">
+        <h4>Follow the steel: scrap to rebar</h4>
+        <p>Tap a stage, or let the billet run.</p>
+        <ol class="stages" id="stages">
+          <li><button data-t="Scrap yard" data-d="Scrap is segregated, then moved with magnetic and grab cranes to the furnace area." aria-pressed="true"><i>1</i><span>Scrap</span></button></li>
+          <li><button data-t="Furnace" data-d="Scrap is melted and the charge adjusted: cast iron raises the carbon level, sponge iron lowers it. Slag is removed." aria-pressed="false"><i>2</i><span>Furnace</span></button></li>
+          <li><button data-t="Chemical lab" data-d="An Optical Emission Spectrometer (OES) checks the composition of samples, more than 20 elements, before the steel is approved." aria-pressed="false"><i>3</i><span>Lab test</span></button></li>
+          <li><button data-t="Continuous casting" data-d="Molten steel at about 1630 °C flows from ladle to tundish to mould, forming 130 × 130 mm billets." aria-pressed="false"><i>4</i><span>Casting</span></button></li>
+          <li><button data-t="Reheating" data-d="Billets are brought back to an even 1150–1200 °C before rolling." aria-pressed="false"><i>5</i><span>Reheat</span></button></li>
+          <li><button data-t="Rolling mill" data-d="A roughing mill and a series of stands reduce the billet step by step, down to rebar as thin as 8 mm." aria-pressed="false"><i>6</i><span>Rolling</span></button></li>
+          <li><button data-t="TMT quenching" data-d="Water cooling hardens the outer surface of the bar (Thermo-Mechanical Treatment)." aria-pressed="false"><i>7</i><span>TMT</span></button></li>
+          <li><button data-t="Quality testing" data-d="Tensile, bend and re-bend tests confirm the bar meets its grade, for example B500DWR." aria-pressed="false"><i>8</i><span>Testing</span></button></li>
+        </ol>
+        <div class="stage-info" aria-live="polite"><h5 id="stageTitle">Scrap yard</h5><p id="stageDesc">Scrap is segregated, then moved with magnetic and grab cranes to the furnace area.</p></div>
+      </article>
+
+      <div class="grid two">
+        <div class="card reveal"><h4>Recommendation 1</h4><p><strong>Automatic mould level control</strong> on the caster, to keep a steady metal level, improve process stability and safety, and reduce reliance on manual operation.</p></div>
+        <div class="card reveal"><h4>Recommendation 2</h4><p>Proposed a <strong>Ladle Refining Furnace (LRF)</strong> for tighter sulphur control, cleaner steel and more precise composition adjustment.</p></div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-head reveal">
+        <p class="pill">Industrial Trainee · 7 days</p>
+        <h3>A1 Polymer</h3>
+        <p class="sub">Traced the end-to-end polymer manufacturing process and supply chain, from raw material handling to finished goods, including how the plant manages continuous schedules and day-to-day shop-floor issues.</p>
+      </div>
+      <div class="grid videos">
+        <figure class="reveal"><video width="360" height="648" class="auto" muted loop playsinline preload="none" poster="assets/video/a1-extrusion.jpg" aria-label="Pipe extrusion line"><source src="assets/video/a1-extrusion.mp4" type="video/mp4"></video><figcaption>Pipe extrusion and cooling</figcaption></figure>
+        <figure class="reveal"><video width="420" height="756" class="auto" muted loop playsinline preload="none" poster="assets/video/a1-floor.jpg" aria-label="Machine on the A1 Polymer production floor"><source src="assets/video/a1-floor.mp4" type="video/mp4"></video><figcaption>On the production floor at A1 Polymer</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-head reveal">
+        <p class="pill">Industrial Trainee · 3 days</p>
+        <h3>Anwar Galvanizing Ltd.</h3>
+        <p class="sub">Observed continuous 24/7 galvanizing operations and material flow, and how teams coordinate across departments to solve on-floor challenges without stalling the line.</p>
+      </div>
+      <div class="grid galva">
+        <figure class="reveal tall"><video width="480" height="864" class="auto" muted loop playsinline preload="none" poster="assets/video/galva-floor.jpg" aria-label="Walkthrough of the galvanizing factory"><source src="assets/video/galva-floor.mp4" type="video/mp4"></video><figcaption>Factory walkthrough</figcaption></figure>
+        <figure class="reveal"><button class="zoom" data-full="assets/img/galva-fittings.jpg"><img width="1100" height="825" loading="lazy" src="assets/img/galva-fittings.jpg" alt="Pile of galvanized pipe elbows"></button><figcaption>Galvanized fittings</figcaption></figure>
+        <figure class="reveal"><button class="zoom" data-full="assets/img/galva-bins.jpg"><img width="1100" height="825" loading="lazy" src="assets/img/galva-bins.jpg" alt="Bins filled with galvanized fittings"></button><figcaption>Sorted and ready</figcaption></figure>
+        <figure class="reveal wide"><button class="zoom" data-full="assets/img/galva-team.jpg"><img width="1100" height="825" loading="lazy" src="assets/img/galva-team.jpg" alt="Four people standing inside the Anwar Galvanizing premises"></button><figcaption>At Anwar Galvanizing</figcaption></figure>
+      </div>
+    </article>
+
+    <div class="grid two">
+      <article class="card reveal">
+        <p class="pill">Industrial visit · 1 day · Gazipur</p>
+        <h4>Marble Di Carrara (Pvt) Ltd.</h4>
+        <p>An on-site visit to observe facility operations, production workflows and manufacturing practices up close.</p>
+      </article>
+      <article class="card reveal">
+        <h4>What I took away</h4>
+        <ul class="ticks">
+          <li><strong>Theory in action:</strong> linked materials, manufacturing and quality coursework to live equipment.</li>
+          <li><strong>Supply chain view:</strong> saw how materials, work-in-process and finished goods move through a 24/7 facility.</li>
+          <li><strong>Problem-solving mindset:</strong> learned what goes wrong on a floor and how teams fix it in real time.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="conveyor" data-next="Tool Room" aria-hidden="true"></div>
+
+<!-- ============ 6. TOOL ROOM ============ -->
+<section class="room" id="tools" data-station="tools">
+  <div class="wrap">
+    <header class="station reveal">
+      <p>Station 06</p>
+      <h2>Tool Room</h2>
+      <span>The tools I use, each with something to show for it.</span>
+    </header>
+
+    <article class="card tool-big reveal">
+      <div>
+        <h3>SOLIDWORKS</h3>
+        <p class="sub">3D modelling · assembly · FEA / static stress analysis</p>
+        <h4>Hexacopter Drone</h4>
+        <p>One of my first SOLIDWORKS projects, made while learning the software. I modelled every part myself and assembled a six-arm drone with hinged, foldable arms and animated propellers.</p>
+        <p class="fine">Also used in: <a href="#drone">Smart Agro Drone</a> · <a href="#bench">Watchmaker Workstation</a> · <a href="#gluegun">Glue Gun</a></p>
+      </div>
+      <div class="hexa">
+        <video width="960" height="540" class="auto" muted loop playsinline preload="none" poster="assets/video/hexacopter.jpg" aria-label="Animation of the hexacopter model rotating with spinning propellers"><source src="assets/video/hexacopter.mp4" type="video/mp4"></video>
+        <button class="zoom" data-full="assets/img/hexacopter.jpg"><img width="1400" height="587" loading="lazy" src="assets/img/hexacopter.jpg" alt="Rendered hexacopter with six arms"></button>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <h3>AutoCAD</h3>
+      <p class="sub">2D drafting · floor plans · space layout</p>
+      <div class="drawings">
+        <figure class="wide">
+          <button class="zoom sheet" data-full="assets/img/layout-machineshop.svg"><img loading="lazy" src="assets/img/layout-machineshop.svg" width="768" height="251" alt="Dimensioned floor plan of a machine shop with machine positions"></button>
+          <figcaption><strong>Machine Shop Layout.</strong> A dimensioned floor plan of a workshop about 30.6 m long, with machine positions, doors, furniture and a separate machine room. Tap to enlarge.</figcaption>
+        </figure>
+        <figure>
+          <button class="zoom sheet" data-full="assets/img/layout-mhlab.jpg"><img loading="lazy" src="assets/img/layout-mhlab.jpg" width="785" height="835" alt="Proposed floor plan of the material handling lab, 6.40 by 6.40 metres"></button>
+          <figcaption><strong>Material Handling Lab Layout.</strong> A course project proposing a 6.40 m × 6.40 m arrangement with a smoother, step-by-step learning flow.</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <div class="pegboard reveal">
+      <article><h4>Minitab</h4><p>Descriptive statistics, Pareto charts, histograms and basic control charts.</p><p class="proof">In use: a Taguchi L9 study of the drone's bolted joints. Bolt diameter had the biggest effect, then torque, then number of fasteners.</p></article>
+      <article><h4>Microsoft Excel</h4><p>Formulas, charts and data analysis.</p><p class="proof">In use: the drone's bill of materials, lifecycle cost and <a href="#drone">break-even model</a>.</p></article>
+      <article><h4>CNC programming</h4><p>G-code and M-code for manufacturing and machining.</p></article>
+      <article><h4>Microsoft Word</h4><p>Technical reports, SOPs and documentation.</p></article>
+      <article><h4>Microsoft PowerPoint</h4><p>Presentations and reporting.</p></article>
+    </div>
+  </div>
+</section>
+
+<div class="conveyor" data-next="Dispatch" aria-hidden="true"></div>
+
+<!-- ============ 7. DISPATCH ============ -->
+<section class="dispatch" id="dispatch" data-station="dispatch">
+  <div class="wrap">
+    <header class="station reveal">
+      <p>Station 07</p>
+      <h2>Dispatch</h2>
+      <span>End of the tour. Thanks for walking through.</span>
+    </header>
+    <h3 class="reveal">Let's build something together.</h3>
+    <div class="contact reveal">
+      <a class="btn primary" href="mailto:mubtasim.nabil@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/mubtasim-nabil" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="assets/cv/Md_Mubtasim_Anjum_Nabil_CV.pdf" download>Download CV</a>
+    </div>
+    <p class="mail reveal">mubtasim.nabil@gmail.com · Dhaka, Bangladesh</p>
+  </div>
+  <div class="yard" aria-hidden="true">
+    <svg class="lorry" viewBox="0 0 260 110">
+      <rect x="4" y="16" width="160" height="70" rx="3" fill="#c7500f"/>
+      <text x="84" y="58" text-anchor="middle">SHIPPED</text>
+      <path d="M168 36h48l36 34v16h-84z" fill="#eef0f3"/><path d="M178 44h32l24 24h-56z" fill="#9fc4e8"/>
+      <g fill="#0d1628"><circle cx="40" cy="90" r="17"/><circle cx="80" cy="90" r="17"/><circle cx="214" cy="90" r="17"/></g>
+      <g fill="#cfd5df"><circle cx="40" cy="90" r="6"/><circle cx="80" cy="90" r="6"/><circle cx="214" cy="90" r="6"/></g>
+    </svg>
+  </div>
+  <footer>
+    <p>© <span id="year">2026</span> Md. Mubtasim Anjum Nabil</p>
+    <a href="#gate">Back to the gate ↑</a>
+  </footer>
+</section>
+
+</main>
+
+<dialog id="lightbox" aria-label="Enlarged picture">
+  <button id="closeBox" aria-label="Close">✕</button>
+  <div class="box-scroll"><img id="boxImg" alt=""></div>
+  <p id="boxHint">Tap the picture to zoom in or out</p>
+</dialog>
+
+<script src="js/main.js" defer></script>
+<script type="module" src="js/viewer.js"></script>
+</body>
+</html>
